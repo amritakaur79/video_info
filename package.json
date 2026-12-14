@@ -1,15 +1,13 @@
 {
   "name": "video_info",
   "version": "1.0.0",
-  "description": "",
-  "license": "ISC",
-  "author": "",
-  "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "electron": "electron ."
   },
   "dependencies": {
-    "electron": "^45.6.2"
+    "@electron/remote": "^2.1.4",
+    "electron": "^45.7.0",
+    "fluent-ffmpeg": "^2.1.3"
   }
 }
